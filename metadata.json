@@ -1,0 +1,57 @@
+{
+  "projectType": "custom",
+  "schema": {
+    "primaryField": "task",
+    "fields": [
+      {
+        "key": "task",
+        "label": "Task",
+        "type": "string",
+        "required": true
+      },
+      {
+        "key": "area",
+        "label": "Area",
+        "type": "enum",
+        "options": ["Kitchen", "Bathroom", "Bedroom", "Living Room", "Garage", "Yard", "Roof", "HVAC", "Plumbing", "Electrical", "Exterior", "Other"],
+        "required": true,
+        "listDisplay": true,
+        "sortable": true
+      },
+      {
+        "key": "frequency",
+        "label": "Frequency",
+        "type": "enum",
+        "options": ["Weekly", "Monthly", "Quarterly", "Bi-Annual", "Annual", "As Needed"],
+        "listDisplay": true,
+        "sortable": true
+      },
+      {
+        "key": "last_done",
+        "label": "Last Completed",
+        "type": "date",
+        "sortable": true
+      },
+      {
+        "key": "cost",
+        "label": "Estimated Cost ($)",
+        "type": "number"
+      },
+      {
+        "key": "priority",
+        "label": "Priority",
+        "type": "priority"
+      },
+      {
+        "key": "completed",
+        "label": "Done",
+        "type": "checked"
+      },
+      {
+        "key": "notes",
+        "label": "Notes",
+        "type": "text"
+      }
+    ]
+  }
+}
